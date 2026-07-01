@@ -40,12 +40,12 @@
 
 #                                             Task 1  Enter user inputs
 
-# name = input("Enter your name: ") 
-# age = input("Enter your age: ")                 
+name = input("Enter your name: ") 
+age = input("Enter your age: ")                 
 
-# print("My name is:", name)
-# print("My age is:", age)
-# print("I like to play games")
+print("My name is:", name)
+print("My age is:", age)
+print("I like to play games")
 
 # output = Enter your name: Vincenzo
 #          Enter your age: 27
@@ -126,8 +126,8 @@
 # else:
 #     print("better luck next time")
 
-    # output =   Ee sala cup namde    --->  if(rcb == "win")
-    # output =   better luck next time  --->  if(rcb == "lose")
+#     output =   Ee sala cup namde    --->  if(rcb == "win")
+#     output =   better luck next time  --->  if(rcb == "lose")
 
 #         ----------------------------------------------------------------------------------------------------
 
@@ -200,7 +200,7 @@
 #     output =   if we enter value as 10 --->  Value is even number
 #     output =   if we enter value as 15 --->  Value is odd number
 
-    #         ----------------------------------------------------------------------------------------------------
+#             ----------------------------------------------------------------------------------------------------
 
 #                                             Task 6  IF ELSE STATEMENT WITH GREATER OR LESS THAN
 
@@ -215,7 +215,7 @@
 # else:
 #     print("Invalid mark")
 
-        #         ----------------------------------------------------------------------------------------------------
+#                 ----------------------------------------------------------------------------------------------------
 
 #                                             Task 7  IF ELSE STATEMENT WITH ADD, SUB, MULTI, DIVI
 
@@ -414,14 +414,14 @@
 # for i in range(1,6):
 #     print(i*i*i)
 
- #          ----------------------------------------------------------------------------------------------------
+#           ----------------------------------------------------------------------------------------------------
 #                                        *   NESTED FOR LOOP  *
 
 # for i in range(1,6):
 #     for j in range(1,11):
 #         print(j,"Apple")
 
- #          ----------------------------------------------------------------------------------------------------
+#           ----------------------------------------------------------------------------------------------------
 
 # for i in range(1,3):
 #     print("week :",i,)
@@ -437,3 +437,9 @@
 
 #          ----------------------------------------------------------------------------------------------------
 
+
+name = ["sam", "John", "Sahil", "vicky", "Vishal"]
+
+print("sorted: ", sorted(name, key=len))
+
+#          ----------------------------------------------------------------------------------------------------
