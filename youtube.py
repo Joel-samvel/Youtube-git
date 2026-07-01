@@ -40,12 +40,12 @@
 
 #                                             Task 1  Enter user inputs
 
-name = input("Enter your name: ") 
-age = input("Enter your age: ")                 
+# name = input("Enter your name: ") 
+# age = input("Enter your age: ")                 
 
-print("My name is:", name)
-print("My age is:", age)
-print("I like to play games")
+# print("My name is:", name)
+# print("My age is:", age)
+# print("I like to play games")
 
 # output = Enter your name: Vincenzo
 #          Enter your age: 27
@@ -438,8 +438,8 @@ print("I like to play games")
 #          ----------------------------------------------------------------------------------------------------
 
 
-name = ["sam", "John", "Sahil", "vicky", "Vishal"]
+# name = ["sam", "John", "Sahil", "vicky", "Vishal"]
 
-print("sorted: ", sorted(name, key=len))
+# print("sorted: ", sorted(name, key=len))
 
 #          ----------------------------------------------------------------------------------------------------
